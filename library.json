@@ -1,0 +1,557 @@
+{
+ "format": "hs-outfits/1",
+ "outfits": [
+  {
+   "id": "qipao",
+   "label": "Red qipao",
+   "family": "female",
+   "bytes": 1251437,
+   "hash": "bc0140e289d34736",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "punkduck_middle_length_qipao",
+     "author": "punkduck",
+     "license": "CC-BY",
+     "pack": "dress03"
+    }
+   ]
+  },
+  {
+   "id": "ballet",
+   "label": "Ballet dress",
+   "family": "female",
+   "bytes": 1440911,
+   "hash": "711f417f09d6ea22",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "mindfront_ballet_dress_the_swan",
+     "author": "Mindfront",
+     "license": "CC-BY",
+     "pack": "dress03"
+    }
+   ]
+  },
+  {
+   "id": "summer",
+   "label": "Summer dress",
+   "family": "female",
+   "bytes": 1396769,
+   "hash": "c1ba238e0f03b8bc",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats_with_flowers",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "toigo_camisole_dress_with_full_skirt",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "dress01"
+    }
+   ]
+  },
+  {
+   "id": "sixties",
+   "label": "Sixties dress",
+   "family": "female",
+   "bytes": 2142292,
+   "hash": "ba063b4a0b0a539f",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "elvs_simple_60s_dress",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "dress02"
+    }
+   ]
+  },
+  {
+   "id": "lace",
+   "label": "White lace dress",
+   "family": "female",
+   "bytes": 1563293,
+   "hash": "9705d823ef6798d6",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats_with_bows",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "mindfront_f_dress_03",
+     "author": "Mindfront",
+     "license": "CC-BY",
+     "pack": "dress03"
+    }
+   ]
+  },
+  {
+   "id": "tennis",
+   "label": "Tennis dress",
+   "family": "female",
+   "bytes": 316932,
+   "hash": "90daa8fef221eb2a",
+   "credits": [
+    {
+     "name": "system_shoes05",
+     "author": "MakeHuman team",
+     "license": "CC0",
+     "pack": "makehuman_system_assets"
+    },
+    {
+     "name": "punkduck_tennis_dress",
+     "author": "punkduck",
+     "license": "CC-BY",
+     "pack": "suits03"
+    }
+   ]
+  },
+  {
+   "id": "skirt",
+   "label": "Long skirt and sweater",
+   "family": "female",
+   "bytes": 1572864,
+   "hash": "3ca852da7786d946",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "toigo_long_full_skirt",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "skirts01"
+    },
+    {
+     "name": "toigo_fisherman_sweater",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shirts01"
+    }
+   ]
+  },
+  {
+   "id": "pink-suit",
+   "label": "Pink suit",
+   "family": "female",
+   "bytes": 1200391,
+   "hash": "1188fb9f0de4d8a9",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "toigo_female_suit_2",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "suits01"
+    }
+   ]
+  },
+  {
+   "id": "goddess",
+   "label": "Goddess dress",
+   "family": "female",
+   "bytes": 1806186,
+   "hash": "3d79d32da059d019",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "elvs_goddess_dress6",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "dress02"
+    }
+   ]
+  },
+  {
+   "id": "dungarees",
+   "label": "Dungarees",
+   "family": "both",
+   "bytes": 545330,
+   "hash": "e11b4272bac1a691",
+   "credits": [
+    {
+     "name": "system_shoes06",
+     "author": "MakeHuman team",
+     "license": "CC0",
+     "pack": "makehuman_system_assets"
+    },
+    {
+     "name": "system_male_worksuit01",
+     "author": "MakeHuman team",
+     "license": "CC0",
+     "pack": "makehuman_system_assets"
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "label": "Office wear",
+   "family": "female",
+   "bytes": 1011691,
+   "hash": "ffb8ddb4918c787f",
+   "credits": [
+    {
+     "name": "toigo_ballet_flats",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "system_female_elegantsuit01",
+     "author": "MakeHuman team",
+     "license": "CC0",
+     "pack": "makehuman_system_assets"
+    }
+   ]
+  },
+  {
+   "id": "navy-suit",
+   "label": "Navy suit",
+   "family": "male",
+   "bytes": 897067,
+   "hash": "7a572f9dd9b147f1",
+   "credits": [
+    {
+     "name": "mindfront_shoes_monk_strap_male",
+     "author": "Mindfront",
+     "license": "CC-BY",
+     "pack": "shoes02"
+    },
+    {
+     "name": "toigo_male_suit_3",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "suits01"
+    }
+   ]
+  },
+  {
+   "id": "dinner",
+   "label": "Dinner jacket",
+   "family": "male",
+   "bytes": 1069354,
+   "hash": "5c77f0bd9cf0bfc3",
+   "credits": [
+    {
+     "name": "mindfront_shoes_monk_strap_male",
+     "author": "Mindfront",
+     "license": "CC-BY",
+     "pack": "shoes02"
+    },
+    {
+     "name": "toigo_suit_with_dinner_jacket",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "suits01"
+    }
+   ]
+  },
+  {
+   "id": "mechanic",
+   "label": "Mechanic",
+   "family": "male",
+   "bytes": 868809,
+   "hash": "cf185ff0ff1756e0",
+   "credits": [
+    {
+     "name": "toigo_ankle_boots_male",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "elvs_male_coveralls_1",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "suits03"
+    }
+   ]
+  },
+  {
+   "id": "racing-man",
+   "label": "Racing driver",
+   "family": "male",
+   "bytes": 861055,
+   "hash": "be462e256e2db0a5",
+   "credits": [
+    {
+     "name": "toigo_ankle_boots_male",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "elvs_racing_fire_suit_male1",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "suits03"
+    }
+   ]
+  },
+  {
+   "id": "racing-woman",
+   "label": "Racing driver",
+   "family": "female",
+   "bytes": 756062,
+   "hash": "dc174e630cd2ee0c",
+   "credits": [
+    {
+     "name": "toigo_ankle_boots_male",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "elvs_racing_fire_suit_female1",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "suits03"
+    }
+   ]
+  },
+  {
+   "id": "tunic",
+   "label": "Embroidered tunic",
+   "family": "male",
+   "bytes": 960417,
+   "hash": "487c8d069c66dcfa",
+   "credits": [
+    {
+     "name": "system_shoes01",
+     "author": "MakeHuman team",
+     "license": "CC0",
+     "pack": "makehuman_system_assets"
+    },
+    {
+     "name": "punkduck_male_classic_jeans",
+     "author": "punkduck",
+     "license": "CC-BY",
+     "pack": "pants02"
+    },
+    {
+     "name": "elvs_male_boho_top1",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "shirts02"
+    }
+   ]
+  },
+  {
+   "id": "galactic",
+   "label": "Galactic warrior",
+   "family": "both",
+   "bytes": 726493,
+   "hash": "facd37df64892a82",
+   "credits": [
+    {
+     "name": "toigo_ankle_boots_male",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "thegreatengineer_galactic_warrior_uniform",
+     "author": "TheGreatEngineer",
+     "license": "CC0",
+     "pack": "suits02"
+    }
+   ]
+  },
+  {
+   "id": "monk",
+   "label": "Monk",
+   "family": "both",
+   "bytes": 1075870,
+   "hash": "c4acadca3984302a",
+   "credits": [
+    {
+     "name": "rehmanpolanski_viking_boots",
+     "author": "RehmanPolanski",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "donitz_monk_robe",
+     "author": "Donitz",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "donitz_monk_robe_hood_down",
+     "author": "Donitz",
+     "license": "CC0",
+     "pack": "suits02"
+    }
+   ]
+  },
+  {
+   "id": "wizard",
+   "label": "Wizard",
+   "family": "both",
+   "bytes": 1204432,
+   "hash": "5fa0b5b49f204cc5",
+   "credits": [
+    {
+     "name": "rehmanpolanski_viking_boots",
+     "author": "RehmanPolanski",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "donitz_monk_robe",
+     "author": "Donitz",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "donitz_monk_robe_hood_down",
+     "author": "Donitz",
+     "license": "CC0",
+     "pack": "suits02"
+    }
+   ]
+  },
+  {
+   "id": "viking",
+   "label": "Viking",
+   "family": "both",
+   "bytes": 934797,
+   "hash": "6634b2ebe2ce2d4f",
+   "credits": [
+    {
+     "name": "rehmanpolanski_viking_pants",
+     "author": "RehmanPolanski",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "rehmanpolanski_viking_boots",
+     "author": "RehmanPolanski",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "rehmanpolanski_viking_tunic",
+     "author": "RehmanPolanski",
+     "license": "CC0",
+     "pack": "suits02"
+    },
+    {
+     "name": "culturalibre_warrior_helmet_02",
+     "author": "culturalibre",
+     "license": "CC-BY",
+     "pack": "hats04"
+    }
+   ]
+  },
+  {
+   "id": "ninja",
+   "label": "Ninja",
+   "family": "both",
+   "bytes": 788800,
+   "hash": "52d05135ed178fc7",
+   "credits": [
+    {
+     "name": "mindfront_f_ninja",
+     "author": "Mindfront",
+     "license": "CC-BY",
+     "pack": "suits03"
+    },
+    {
+     "name": "toigo_ankle_boots_male",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    }
+   ]
+  },
+  {
+   "id": "winter",
+   "label": "Winter knitwear",
+   "family": "both",
+   "bytes": 1089121,
+   "hash": "85469f7b7d45f203",
+   "credits": [
+    {
+     "name": "punkduck_male_classic_jeans",
+     "author": "punkduck",
+     "license": "CC-BY",
+     "pack": "pants02"
+    },
+    {
+     "name": "punkduck_winter_boots",
+     "author": "punkduck",
+     "license": "CC-BY",
+     "pack": "shoes03"
+    },
+    {
+     "name": "mindfront_knitted_sweater_02",
+     "author": "Mindfront",
+     "license": "CC-BY",
+     "pack": "shirts02"
+    }
+   ]
+  },
+  {
+   "id": "explorer",
+   "label": "Explorer",
+   "family": "both",
+   "bytes": 803000,
+   "hash": "88fde28dfe6fb724",
+   "credits": [
+    {
+     "name": "toigo_ankle_boots_male",
+     "author": "MargaretToigo",
+     "license": "CC0",
+     "pack": "shoes01"
+    },
+    {
+     "name": "cortu_cargo_pants",
+     "author": "Cortu",
+     "license": "CC0",
+     "pack": "pants01"
+    },
+    {
+     "name": "elvs_male_shirt_untucked_bd1",
+     "author": "Elvaerwyn",
+     "license": "CC-BY",
+     "pack": "shirts02"
+    }
+   ]
+  }
+ ]
+}
